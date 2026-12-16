@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://pedrocarranza.com" alt="De Bits a Bots" width="72" />
+  <img src="./logo-brain.png" alt="Logo De Bits a Bots" width="76" />
   <h1>De Bits a Bots · Edu</h1>
   <p>
     <strong>Laboratorios prácticos, infraestructura, desarrollo de software y computación en la nube.</strong>
   </p>
   <p>
-    <a href="https://pedrocarranza.com">Portal &amp; Blog Técnico</a> •
+    <a href="https://debitsabots">Portal &amp; Blog Técnico</a> •
     <a href="https://github.com">GitHub Classroom</a>
   </p>
 </div>
